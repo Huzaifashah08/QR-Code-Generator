@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a customized QR code for links, websites, and more. Download or share it in seconds.">
+    <meta name="theme-color" content="#f5f6fa">
+    <title>QR Studio — QR Code Generator</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Ballwictb/font-awesome-sixball-v2@main/six-rp/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js"></script>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="QR Studio home">
+                <span class="brand-mark"><i class="fas fa-qrcode" aria-hidden="true"></i></span>
+                <span class="brand-name">qr<span>studio</span></span>
+            </a>
+            <div class="topbar-note"><span class="status-dot"></span> Your QR, your style</div>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">SIMPLE. CUSTOM. READY TO SHARE.</p>
+            <h1>Make a QR code<br><span>for anything.</span></h1>
+            <p class="intro-copy">Turn a link into a QR code you’ll be proud to share.</p>
+        </section>
+
+        <section class="generator-grid" aria-label="QR code generator">
+            <div class="editor-card">
+                <div class="card-heading">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h2>Make it yours</h2>
+                        <p>Add your content and choose a style.</p>
+                    </div>
+                </div>
+
+                <div class="field-group">
+                    <label class="field-label" for="urlInput">Website or text</label>
+                    <div class="url-control">
+                        <i class="fas fa-link" aria-hidden="true"></i>
+                        <input type="text" id="urlInput" placeholder="https://example.com" autocomplete="url">
+                    </div>
+                    <span class="field-hint">Paste a link or type any text to encode.</span>
+                </div>
+
+                <div class="field-group size-group">
+                    <div class="field-heading">
+                        <label class="field-label" for="sizeInput">Output size</label>
+                        <output class="size-value" id="sizeOutput" for="sizeInput"><span id="sizeValue">200</span> <span class="size-unit">px</span></output>
+                    </div>
+                    <input type="range" id="sizeInput" value="200" min="100" max="400" aria-label="Output size">
+                    <div class="range-labels"><span>100 px</span><span>400 px</span></div>
+                </div>
+
+                <div class="field-group">
+                    <span class="field-label">Color palette</span>
+                    <div class="color-grid">
+                        <label class="color-control" for="fgColor">
+                            <span>Code color</span>
+                            <input type="color" id="fgColor" value="#000000">
+                        </label>
+                        <label class="color-control" for="bgColor">
+                            <span>Background</span>
+                            <input type="color" id="bgColor" value="#ffffff">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="field-group image-group">
+                    <label class="field-label" for="imageInput">Add a center image <span class="optional-label">OPTIONAL</span></label>
+                    <input type="file" id="imageInput" accept="image/*">
+                    <span class="field-hint">A small logo adds a personal touch.</span>
+                </div>
+            </div>
+
+            <aside class="preview-card" aria-label="QR code preview and actions">
+                <div class="preview-heading">
+                    <div>
+                        <p class="preview-kicker">YOUR DESIGN</p>
+                        <h2>Live preview</h2>
+                    </div>
+                    <span class="live-badge"><span></span> LIVE</span>
+                </div>
+
+                <div class="qr-stage">
+                    <canvas id="qrCode" aria-label="Generated QR code"></canvas>
+                </div>
+                <p class="preview-hint"><i class="fas fa-circle-info" aria-hidden="true"></i> Scan to test your QR code before sharing.</p>
+
+                <button type="button" class="download-button" id="downloadButton">
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    Download PNG
+                    <span class="button-format">PNG</span>
+                </button>
+
+                <div class="share-actions">
+                    <button type="button" class="share-button" id="whatsappButton">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                        WhatsApp
+                    </button>
+                    <button type="button" class="share-button" id="discordButton">
+                        <i class="fab fa-discord" aria-hidden="true"></i>
+                        Discord
+                    </button>
+                </div>
+            </aside>
+        </section>
+
+        <footer class="page-footer">
+            <span>Made for sharing, with care.</span>
+            <div class="social-links" aria-label="Social links">
+                <a href="https://github.com/Huzaifashah08" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://gravatar.com/ballwictb" target="_blank" rel="noopener noreferrer" aria-label="Profile"><i class="fa-solid fa-user-plus" aria-hidden="true"></i></a>
+                <a href="https://ieslaarboleda.com" target="_blank" rel="noopener noreferrer" aria-label="Website"><i class="fa-regular fa-globe" aria-hidden="true"></i></a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
